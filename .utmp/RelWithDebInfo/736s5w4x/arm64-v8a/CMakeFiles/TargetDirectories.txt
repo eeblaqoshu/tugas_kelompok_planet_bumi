@@ -1,0 +1,8 @@
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Bu Eri/ar & vr/Project Unity/pertemuan_6/kelompok6/.utmp/RelWithDebInfo/736s5w4x/arm64-v8a/CMakeFiles/edit_cache.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Bu Eri/ar & vr/Project Unity/pertemuan_6/kelompok6/.utmp/RelWithDebInfo/736s5w4x/arm64-v8a/CMakeFiles/rebuild_cache.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Bu Eri/ar & vr/Project Unity/pertemuan_6/kelompok6/.utmp/RelWithDebInfo/736s5w4x/arm64-v8a/GameActivity/CMakeFiles/game.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Bu Eri/ar & vr/Project Unity/pertemuan_6/kelompok6/.utmp/RelWithDebInfo/736s5w4x/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Bu Eri/ar & vr/Project Unity/pertemuan_6/kelompok6/.utmp/RelWithDebInfo/736s5w4x/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Bu Eri/ar & vr/Project Unity/pertemuan_6/kelompok6/.utmp/RelWithDebInfo/736s5w4x/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Bu Eri/ar & vr/Project Unity/pertemuan_6/kelompok6/.utmp/RelWithDebInfo/736s5w4x/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Bu Eri/ar & vr/Project Unity/pertemuan_6/kelompok6/.utmp/RelWithDebInfo/736s5w4x/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

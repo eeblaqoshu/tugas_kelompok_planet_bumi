@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="CW.Common.csproj" />
+  <Project Path="LeanCommon.csproj" />
+  <Project Path="LeanTouch.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+</Solution>
