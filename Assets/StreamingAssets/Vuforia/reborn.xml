@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="gunung" size="1023.000000 570.653076" />
+    <ImageTarget name="gurunpasir" size="1024.000000 682.121399" />
+    <ImageTarget name="laut" size="1024.000000 578.176880" />
+    <ImageTarget name="hutan" size="1024.000000 576.000000" />
+    <ImageTarget name="gletser" size="1024.000000 682.121399" />
+    <ImageTarget name="bumi" size="1024.000000 1024.000000" />
+  </Tracking>
+</QCARConfig>

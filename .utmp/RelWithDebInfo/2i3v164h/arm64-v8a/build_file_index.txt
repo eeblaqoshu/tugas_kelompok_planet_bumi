@@ -1,0 +1,2 @@
+G:\D\it's me\Kuliah Polines\SEMESTER 2\Pak Ambar AR & VR\Pertemuan 9\reborn\unity\omi\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+G:\D\it's me\Kuliah Polines\SEMESTER 2\Pak Ambar AR & VR\Pertemuan 9\reborn\unity\omi\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

@@ -1,0 +1,10 @@
+# ninja log v5
+37	6086	8019112728730007	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	c701b0fb2fda82d0
+67	6158	8019112728830008	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	edddf2203dbc42ed
+12	6183	8019112729535468	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	8d3c6597543a7d92
+23	6380	8019112732025504	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	8f57511a8092cbc3
+51	7282	8019112741400216	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	ddf646cc63a5806e
+1	7843	8019112747156369	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	f236b51908be66ab
+6159	9374	8019112762578913	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	5647e954e406b370
+6124	9807	8019112766946858	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	f447f170d4558dc9
+9809	10110	8019112770100603	G:/D/it's me/Kuliah Polines/SEMESTER 2/Pak Ambar AR & VR/Pertemuan 9/reborn/unity/omi/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2i3v164h/obj/arm64-v8a/libgame.so	880007f96b97ccfc

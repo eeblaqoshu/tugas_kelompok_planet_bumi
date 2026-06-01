@@ -1,0 +1,11 @@
+Model Information:
+* title:	Ocean and Mountain
+* source:	https://sketchfab.com/3d-models/ocean-and-mountain-6b5644678e444d82b2f20cfaa8bbf075
+* author:	Farhad.Samey (https://sketchfab.com/Farhad.Samey)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Ocean and Mountain" (https://sketchfab.com/3d-models/ocean-and-mountain-6b5644678e444d82b2f20cfaa8bbf075) by Farhad.Samey (https://sketchfab.com/Farhad.Samey) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

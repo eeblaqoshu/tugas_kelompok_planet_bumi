@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "kelompok6.slnx",
+    "dotnet.defaultSolution": "omi.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }

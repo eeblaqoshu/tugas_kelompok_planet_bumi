@@ -1,0 +1,5 @@
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Pak Ambar AR & VR/Pertemuan 9/reborn/unity/omi/.utmp/RelWithDebInfo/2i3v164h/arm64-v8a/CMakeFiles/edit_cache.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Pak Ambar AR & VR/Pertemuan 9/reborn/unity/omi/.utmp/RelWithDebInfo/2i3v164h/arm64-v8a/CMakeFiles/rebuild_cache.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Pak Ambar AR & VR/Pertemuan 9/reborn/unity/omi/.utmp/RelWithDebInfo/2i3v164h/arm64-v8a/GameActivity/CMakeFiles/game.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Pak Ambar AR & VR/Pertemuan 9/reborn/unity/omi/.utmp/RelWithDebInfo/2i3v164h/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+G:/D/it's me/Kuliah Polines/SEMESTER 2/Pak Ambar AR & VR/Pertemuan 9/reborn/unity/omi/.utmp/RelWithDebInfo/2i3v164h/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

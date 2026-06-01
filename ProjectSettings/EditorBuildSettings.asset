@@ -4,6 +4,30 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Mulai.unity
+    guid: ff6bc8741def1594c874ac83fe1e6c32
+  - enabled: 1
+    path: Assets/image.unity
+    guid: 67ae39da2d98bc84eae0406642e0403d
+  - enabled: 1
+    path: Assets/Credit.unity
+    guid: 4c1762442a332184790dd81da7ae4561
+  - enabled: 1
+    path: Assets/Instruksi.unity
+    guid: 0892d9e6bb8a9ff4ab6c0b7c19ff6656
+  - enabled: 1
+    path: Assets/DetailObjek.unity
+    guid: d30ae1e7004213f4296f7951353ee312
+  - enabled: 1
+    path: Assets/Exit.unity
+    guid: c9a8ba90922e1654d966225f9f698799
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 788ae16c9861aba45bc865d17dcd375a, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 7f986fd740b259e4eaa5c8b6bf3ee1c5, type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: c367e5c2fab275146bc761670b5bac21, type: 2}
